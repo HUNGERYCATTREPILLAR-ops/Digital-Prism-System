@@ -26,7 +26,7 @@ Authority is read against the Top Voice Standard for your field, which shapes yo
 
 ## What you need
 1. Your full LinkedIn data archive (Settings → Data privacy → Get a copy of your data). It can take up to 24 hours to arrive. Wait for it: it is the critical input for a nuanced, Verified result.
-2. Your LinkedIn analytics export (Analytics → Content → Export, last 365 days).
+2. Your LinkedIn analytics export (Analytics → Content → Export). Choose the past 365 days, not a shorter option: the system is built and tested on a full year of data. If you run it every quarter, use the same setting each time so your runs compare like with like.
 3. ChatGPT, Claude or Copilot, a version that accepts file uploads.
 
 Upload the whole ZIP as LinkedIn sends it. The system reads only your profile and content files, but your assistant receives the full file, so use a chat you trust.
