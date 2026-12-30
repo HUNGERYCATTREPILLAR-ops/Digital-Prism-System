@@ -9,7 +9,7 @@ Stop guessing your influence. The Digital Prism System turns your own LinkedIn d
 | File | What it is |
 |---|---|
 | START-HERE.html | Product Guide: the problem, your strategic map, and three steps to get it |
-| digital-prism-system-v1.10.md | The Digital Prism System file you upload to your AI assistant |
+| digital-prism-system-v1.11.md | The Digital Prism System file you upload to your AI assistant |
 | example-output.html | A sample dashboard on a fictional profile |
 
 ## How your Impact Score is built: the Four A's
@@ -25,7 +25,7 @@ Signal over schedule. The score rewards the evidence in what you write, not how 
 Authority is read against the Top Voice Standard for your field, which shapes your insights and your One Move.
 
 ## What you need
-1. Your full LinkedIn data archive (Settings → Data privacy → Get a copy of your data). It can take up to 24 hours to arrive.
+1. Your full LinkedIn data archive (Settings → Data privacy → Get a copy of your data). It can take up to 24 hours to arrive. Wait for it: it is the critical input for a nuanced, Verified result.
 2. Your LinkedIn analytics export (Analytics → Content → Export, last 365 days).
 3. ChatGPT, Claude or Copilot, a version that accepts file uploads.
 
@@ -35,6 +35,6 @@ Upload the whole ZIP as LinkedIn sends it. The system reads only your profile an
 - Your assistant asks one question first: "Shall I build your Digital Prism dashboard?" Say yes.
 - It takes about ten minutes once your files are uploaded.
 - A Working section with every count and calculation comes first. Your dashboard comes at the end, as a download or as code to save.
-- Different assistants can differ by a few points, and the archetype can change when two strengths are close. Each result shows its working so you can check it.
+- Results can vary by a few points between runs or assistants, because the AI reads some signals as judgement calls, and The One Move can change when two levers are close. The archetype can change when two strengths are close. Each result shows its working so you can check it.
 
-The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.10, December 2026.
+The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.11, December 2026.
