@@ -9,7 +9,7 @@ Stop guessing your influence. The Digital Prism System turns your own LinkedIn d
 | File | What it is |
 |---|---|
 | START-HERE.html | Product Guide: the problem, your strategic map, and three steps to get it |
-| digital-prism-system-v1.9.md | The Digital Prism System file you upload to your AI assistant |
+| digital-prism-system-v1.10.md | The Digital Prism System file you upload to your AI assistant |
 | example-output.html | A sample dashboard on a fictional profile |
 
 ## How your Impact Score is built: the Four A's
@@ -37,4 +37,4 @@ Upload the whole ZIP as LinkedIn sends it. The system reads only your profile an
 - A Working section with every count and calculation comes first. Your dashboard comes at the end, as a download or as code to save.
 - Different assistants can differ by a few points, and the archetype can change when two strengths are close. Each result shows its working so you can check it.
 
-The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.9, December 2026.
+The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.10, December 2026.
