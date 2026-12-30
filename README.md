@@ -5,10 +5,30 @@ Stop guessing your influence. The Digital Prism System turns your own LinkedIn d
 
 **Start here:** open `START-HERE.html`, the Product Guide.
 
+## What's in this release
 | File | What it is |
 |---|---|
 | START-HERE.html | Product Guide: the problem, your strategic map, and three steps to get it |
-| digital-prism-system-v1.4.md | The Digital Prism System file you upload to your AI assistant |
+| digital-prism-system-v1.5.md | The Digital Prism System file you upload to your AI assistant |
 | example-output.html | A sample dashboard on a fictional profile |
 
-The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.4, December 2026.
+## How your Impact Score is built: the Four A's
+Signal over schedule. The score rewards the evidence in what you write, not how often you post.
+
+| A | Weight | What it measures |
+|---|---|---|
+| Authority | 35% | The evidence in your posts, articles and comments, each backed by a quoted sentence |
+| Audience | 30% | How closely the people who see your work match the people you write for |
+| Activation | 25% | How often your content moves people to respond, per impression |
+| Adherence | 10% | How steadily you show up over the year, kept light because regular posting is easy to automate |
+
+Authority is read against the Top Voice Standard for your field, which shapes your insights and your One Move.
+
+## What you need
+1. Your full LinkedIn data archive (Settings → Data privacy → Get a copy of your data). It can take up to 24 hours to arrive.
+2. Your LinkedIn analytics export (Analytics → Content → Export, last 365 days).
+3. ChatGPT, Claude or Copilot, a version that accepts file uploads.
+
+Upload the whole ZIP as LinkedIn sends it. The system reads only your profile and content files, but your assistant receives the full file, so use a chat you trust.
+
+The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.5, December 2026.
