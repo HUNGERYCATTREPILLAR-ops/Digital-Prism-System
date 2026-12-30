@@ -9,7 +9,7 @@ Stop guessing your influence. The Digital Prism System turns your own LinkedIn d
 | File | What it is |
 |---|---|
 | START-HERE.html | Product Guide: the problem, your strategic map, and three steps to get it |
-| digital-prism-system-v1.5.md | The Digital Prism System file you upload to your AI assistant |
+| digital-prism-system-v1.6.md | The Digital Prism System file you upload to your AI assistant |
 | example-output.html | A sample dashboard on a fictional profile |
 
 ## How your Impact Score is built: the Four A's
@@ -31,4 +31,4 @@ Authority is read against the Top Voice Standard for your field, which shapes yo
 
 Upload the whole ZIP as LinkedIn sends it. The system reads only your profile and content files, but your assistant receives the full file, so use a chat you trust.
 
-The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.5, December 2026.
+The Impact Score is a Digital Prism measure, not a LinkedIn metric. Version 1.6, December 2026.
